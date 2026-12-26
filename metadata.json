@@ -1,0 +1,6 @@
+{
+  "name": "GhostMail Reverse Proxy",
+  "description": "Transparent Node.js/TypeScript reverse proxy forwarding all traffic and API requests to ghost-mail.cc, including Gmail alias support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
